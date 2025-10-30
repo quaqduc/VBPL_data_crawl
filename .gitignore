@@ -1,0 +1,38 @@
+# Ignore data and document files
+*.pdf
+*.txt
+*.json
+
+# Ignore temporary and cache files
+*.log
+*.tmp
+*.bak
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+venv/
+.env/
+env/
+.venv/
+
+# Ignore VSCode and IDE settings
+.vscode/
+.idea/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Playwright artifacts
+playwright-report/
+test-results/
+screenshots/
+
+# Ignore generated HTML or crawl output (optional)
+output.html
+output/
